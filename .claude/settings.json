@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(clerk-setup)",
+      "Skill(clerk-setup:*)",
+      "Skill(clerk-nextjs-patterns)",
+      "Skill(clerk-nextjs-patterns:*)"
+    ]
+  }
+}
